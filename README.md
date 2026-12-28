@@ -1,15 +1,30 @@
 # ReachOut
 
-A hyperlocal demand router — the anti-Amazon. A shopper types what they need
-("algo para el dolor de cabeza", "cargador usb c"); every shop within a radius
-that has it in live stock is pinged instantly; the shopper gets a ranked,
-factual list — who has it, how far, at what price — beside a live map of the
-city's inventory network. You don't browse a store: you say what you need and
-nearby stores answer.
+Small shops are closing everywhere. Big stores are more efficient, but a city loses its heart when the small ones go. ReachOut is my attempt to give small shops the same advantage: know what the city wants, stock it, and be found by people nearby.
 
-Madrid is the test market. Shop identities are **real** (an OpenStreetMap
-snapshot, ~3,300 shops, committed to the repo); stock is **synthetic**, seeded
-deterministically per shop and flagged `synthetic: true`.
+**This project is closed** (June to September 2026). What's here is a working prototype for Madrid that runs on your own computer.
+
+## The idea, and how far it got
+
+| Step | What it means | Status |
+|---|---|---|
+| **1. Be found** | You type what you need on your phone, like "algo para el dolor de cabeza" or "cargador usb c", and see which shops near you have it, how far they are and what it costs. | **Prototype built.** About 3,300 real Madrid shops, from OpenStreetMap. Their stock is simulated. |
+| **2. Know what the city wants** | Shopkeepers see what people in Madrid are searching for, and which of their products match. | **Prototype built.** It ran on real Google Trends searches in August 2026. |
+| **3. Stock it together** | ReachOut supplies all the small shops, so together they buy and move goods as well as a big chain does. | **Not built.** This was the next step. |
+
+## What I learned
+
+Shoppers only come if the shops are there, and shops only join if the shoppers are there. That's why I built step 2 on public search data. It gives a shopkeeper something useful on day one, with nothing to install and nobody else on the app yet.
+
+## What isn't true yet
+
+- No shop has connected its real stock. A simulator makes up every stock number, and each one is marked `synthetic: true`.
+- The search trends cover the whole Madrid region, not single neighbourhoods.
+- You can't order anything, and nothing gets delivered.
+
+## How it works
+
+The search runs in five stages. Plain Python handles everything that has to be exact: shops, distances, stock, matching and ranking. AI only touches language, and its output is checked before anything uses it.
 
 The app has two faces, both served by the same frontend:
 
