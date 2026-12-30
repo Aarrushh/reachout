@@ -1,10 +1,31 @@
 # ReachOut
 
-Small shops are closing everywhere. Big stores are more efficient, but a city loses its heart when the small ones go. ReachOut is my attempt to give small shops the same advantage: know what the city wants, stock it, and be found by people nearby.
+**One search across the small shops near you, so they can compete with the big ones.**
 
-**This project is closed** (June to September 2026). What's here is a working prototype for Madrid that runs on your own computer.
+Local retail, logistics · Founder and developer · June to September 2026 · Closed
 
-## The idea, and how far it got
+## The idea
+
+Small shops are closing everywhere. Big stores are more efficient, but a city loses its heart when the small ones go.
+
+I spoke to shop owners in India who were losing trade to fast-delivery apps like Blinkit. With an app like that, you search once, see what's in stock and order it. The shop down the road may have the same thing, but you can't see that from your phone, so you don't go.
+
+ReachOut is my attempt to give small shops the same advantages:
+
+- **If you're shopping**, you type what you need, even something as vague as "something for a headache". You see which shops near you have it, how far away they are and what it costs.
+- **If you run a shop**, you see what people in your city are searching for, so you know what to stock.
+
+Later, ReachOut would also have supplied the shops, so that together they could buy and move goods as well as a big chain does. I closed the project before building that part.
+
+## What I did
+
+- Spoke to shop owners in India, then designed a way for small shops to compete: one search across every shop in a city, and data on what people want to buy
+- Built a prototype in Python, SQL and React that searches 3,300 real Madrid shops with simulated stock
+- Built a dashboard that shows shopkeepers what Madrid is searching for; it ran on real Google Trends data in August 2026
+
+## How far it got
+
+What's here is a working prototype for Madrid that runs on your own computer. It isn't live.
 
 | Step | What it means | Status |
 |---|---|---|
